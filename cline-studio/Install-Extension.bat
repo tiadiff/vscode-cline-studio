@@ -18,8 +18,11 @@ if not exist "%VSIX_FILE%" (
     exit /b 1
 )
 
-echo Installing into isolated Studio profile...
+echo Installing Cline Studio into isolated Studio profile...
 call code --user-data-dir "%DATA_DIR%" --extensions-dir "%EXT_DIR%" --install-extension "%VSIX_FILE%" --force
+
+echo Installing official Cline (saoudrizwan.claude-dev) side-by-side into isolated Studio profile...
+call code --user-data-dir "%DATA_DIR%" --extensions-dir "%EXT_DIR%" --install-extension "saoudrizwan.claude-dev" --force
 
 echo.
 echo Do you also want to install the extension into your main VS Code?

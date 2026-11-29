@@ -41,11 +41,12 @@ if not exist "%USER_DIR%\keybindings.json" (
     if exist "%CONFIG_DIR%\keybindings.json" copy /y "%CONFIG_DIR%\keybindings.json" "%USER_DIR%\keybindings.json" >nul
 )
 
-:: Auto-install extension into isolated directory on first run if VSIX is present
+:: Auto-install extensions into isolated directory on first run
 if not exist "%EXT_DIR%\extensions.json" (
     if exist "%VSIX_FILE%" (
         call "%CODE_CLI%" --user-data-dir "%DATA_DIR%" --extensions-dir "%EXT_DIR%" --install-extension "%VSIX_FILE%" --force >nul 2>&1
     )
+    call "%CODE_CLI%" --user-data-dir "%DATA_DIR%" --extensions-dir "%EXT_DIR%" --install-extension "saoudrizwan.claude-dev" --force >nul 2>&1
 )
 
 :: Ensure Desktop shortcut exists with custom Cline Agent Studio icon

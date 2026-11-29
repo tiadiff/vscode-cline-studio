@@ -27,7 +27,7 @@ if (-not (Test-Path (Join-Path $UserDir "keybindings.json"))) {
     Write-Host "[OK] Initialized isolated keybindings.json"
 }
 
-# 2. Install VSIX into isolated extensions directory
+# 2. Install VSIX (Cline Studio for Local AI) and official Cline (for Cloud/Gemini API keys)
 if (Test-Path $VsixFile) {
     Write-Host "[...] Installing Cline Studio extension into isolated profile..."
     & code --user-data-dir $DataDir --extensions-dir $ExtDir --install-extension $VsixFile --force
@@ -35,9 +35,13 @@ if (Test-Path $VsixFile) {
         Write-Host "[...] Installing Cline Studio extension into main VS Code..."
         & code --install-extension $VsixFile --force
     }
-} else {
+}
+else {
     Write-Warning "cline-fullscreen.vsix not found in $ScriptDir. Download it from Releases or build from source."
 }
+
+Write-Host "[...] Installing official Cline (saoudrizwan.claude-dev) side-by-side into isolated profile..."
+& code --user-data-dir $DataDir --extensions-dir $ExtDir --install-extension "saoudrizwan.claude-dev" --force
 
 # 3. Create Desktop shortcut with custom icon
 & powershell.exe -NoProfile -ExecutionPolicy Bypass -File (Join-Path $ScriptDir "Create-Desktop-Shortcut.ps1")

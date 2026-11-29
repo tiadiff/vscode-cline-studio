@@ -14,7 +14,7 @@ A minimalist, distraction-free dark grayscale AI coding workspace built on top o
   - Clean File Explorer (left), single-file Code Editor (`showTabs: single`, 1 file at a time in the center), and locked Cline Studio panel (right).
   - Toggle between **Explorer + Editor + Cline** and **Solo Cline** full-window focus mode via **Settings -> General & Layout** or the top bar button.
 - **Startup Project Picker**: Minimal dark WPF dialog on launch with recent project history and native Windows folder browser.
-- **100% Isolated Profile**: Uses local `data/` and `extensions/` directories (gitignored) so your regular VS Code setup, extensions, and settings remain completely untouched.
+- **100% Isolated Profile & Side-by-Side Official Cline**: Uses local `data/` and `extensions/` directories (gitignored) so your regular VS Code setup stays untouched. **Cline Studio** (`tiadiff.cline-studio`) uses isolated commands (`cline-studio.*`), URI schemes (`cline-studio-diff`, `cline-studio-edit-preview`), and storage (`~/.cline-studio`), allowing the official **Cline** extension (`saoudrizwan.claude-dev`, storage `~/.cline`) to run side-by-side with independent API keys (e.g. Local AI in Cline Studio + Gemini API in official Cline).
 
 ## Quick Start (Windows)
 
