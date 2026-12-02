@@ -38,7 +38,7 @@
   "zenMode.fullScreen": false,
   "zenMode.hideTabs": false,
   "zenMode.hideStatusBar": false,
-  "cline-studio.autoLaunchFullScreen": true,
+  "cline-studio.autoLaunchFullScreen": false,
   "cline-studio.showExplorerAndEditor": true,
   "security.workspace.trust.enabled": false,
   "workbench.colorCustomizations": {
