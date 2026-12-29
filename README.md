@@ -4,7 +4,7 @@
   <img src="cline-studio/assets/cline-studio.png" width="84" alt="Cline Agent Studio" />
 </p>
 
-An official fork of [Visual Studio Code (`Code - OSS`)](https://github.com/microsoft/vscode) tailored as a minimalist, monochrome dark grayscale AI coding workstation centered around [Cline Studio (`tiadiff/cline-studio`)](https://github.com/tiadiff/cline-studio).
+An unofficial fork of [Visual Studio Code (`Code - OSS`)](https://github.com/microsoft/vscode) tailored as a minimalist, monochrome dark grayscale AI coding workstation centered around [Cline Studio (`tiadiff/cline-studio`)](https://github.com/tiadiff/cline-studio). It is an independent project, not affiliated with Microsoft or Cline.
 
 ### Highlights
 
