@@ -4,13 +4,13 @@
   <img src="cline-studio/assets/cline-studio.png" width="84" alt="Cline Agent Studio" />
 </p>
 
-An unofficial fork of [Visual Studio Code (`Code - OSS`)](https://github.com/microsoft/vscode) tailored as a minimalist, monochrome dark grayscale AI coding workstation centered around [Cline Studio (`tiadiff/cline-studio`)](https://github.com/tiadiff/cline-studio). It is an independent project, not affiliated with Microsoft or Cline.
+An unofficial fork of [Visual Studio Code (`Code - OSS`)](https://github.com/microsoft/vscode) tailored as a minimalist, monochrome dark grayscale AI coding workstation centered around Cline Studio. It is an independent project, not affiliated with Microsoft or Cline.
 
 ### Highlights
 
 - **Monochrome Office Minimal Dark Workspace**: Matte charcoal (`#0e0f10`) workbench and webview theme with offline `Inter Variable` and `Geist Mono Variable` fonts.
 - **Focused 3-Pane or Solo Cline Layout**: File Explorer (left), single-file Code Editor (`showTabs: single`, 1 file at a time in the center), and locked Cline Studio panel (right) — switchable to Cline-only full-window mode from Settings or the top Studio bar.
-- **Inline Model & Context Window Controls + Per-Message `tok/s` Metrics**: Powered by the companion [tiadiff/cline-studio](https://github.com/tiadiff/cline-studio) extension fork.
+- **Inline Model & Context Window Controls + Per-Message `tok/s` Metrics**: Powered by the companion Cline Studio extension, a fork of Cline.
 - **Startup Project Picker & Custom Desktop App Icon**: Minimal dark project selector on launch with recent project history and automatic Desktop shortcut creation (`cline-studio/assets/cline-studio.ico`).
 - **Fully Isolated Profile**: Stores all runtime data, extensions, and sessions inside gitignored local directories (`data/`, `extensions/`) without touching your existing VS Code installation.
 
